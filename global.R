@@ -262,3 +262,13 @@ bygg_kategori_diagram <- function(data, grupp_var, matt, titel, x_lab, farg = fa
     skala_y_tal() +
     theme(legend.position = "none")
 }
+
+# Räknar ut sista månad för beslutade medel, som visas på alla sidor och tydliggör till och med vilken månad som data sträcker sig.
+
+manadsnamn <- c("januari","februari","mars","april","maj","juni",
+                "juli","augusti","september","oktober","november","december")
+
+senaste_beslut <- max(data_trans$beslut_manad, na.rm = TRUE)
+
+data_tom_text <- paste0(manadsnamn[as.integer(format(senaste_beslut, "%m"))], " ",
+                        format(senaste_beslut, "%Y"))

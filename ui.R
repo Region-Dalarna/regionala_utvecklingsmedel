@@ -22,9 +22,14 @@ shinyUI(
         tags$img(src = 'logo_liggande_fri_vit.png', alt = 'Region Dalarna')
       )
     ),
-
     tags$div(
       style = "max-width:1400px; margin:0 auto; padding: 0 24px;",
+
+      tags$p(
+        class = "text-muted small",
+        style = "margin: 10px 0 0 0;",
+        paste0("Statistiken omfattar beslut till och med sista ", data_tom_text, ".")
+      ),
 
       tabsetPanel(
         id = "huvudflikar",
