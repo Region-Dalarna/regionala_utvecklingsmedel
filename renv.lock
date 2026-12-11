@@ -2819,7 +2819,7 @@
       "Source": "GitHub",
       "Title": "Runtime-hjälpare för Region Dalarnas Shiny-appar",
       "Authors@R": "c( person(\"Peter\", \"Möller\", , \"larspetermoller@gmail.com\", role = c(\"aut\", \"cre\")), person(\"Region Dalarna\", role = \"cph\") )",
-      "Description": "Hjälpfunktioner som Region Dalarnas Shiny-appar använder i drift: databasuppkopplingar (läs/skriv), lösenordshantering via .Renviron, tabellistning i PostGIS, EWKB-till-sf-konvertering och gemensam shiny.telemetry-loggning. Utbrutet ur func_shinyappar.R i Region-Dalarna/funktioner.",
+      "Description": "Hjälpfunktioner som Region Dalarnas Shiny-appar använder i drift: databasuppkopplingar (läs/skriv), lösenordshantering via .Renviron, tabellistning i PostGIS, EWKB-till-sf-konvertering, gemensam shiny.telemetry-loggning, en gratis bakgrundskarta för leaflet-kartor och ett delat julpynt (julspecial()). Utbrutet ur func_shinyappar.R i Region-Dalarna/funktioner.",
       "License": "MIT + file LICENSE",
       "Encoding": "UTF-8",
       "Roxygen": "list(markdown = TRUE)",
@@ -2828,11 +2828,14 @@
       ],
       "Imports": [
         "DBI",
+        "htmltools",
+        "htmlwidgets",
         "jsonlite",
         "RPostgres",
         "stats"
       ],
       "Suggests": [
+        "leaflet",
         "sf",
         "shiny.telemetry",
         "testthat (>= 3.0.0)",
