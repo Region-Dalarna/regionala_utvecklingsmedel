@@ -361,7 +361,7 @@ med ca hälften 1:1-medel och hälften EU-medel, framförallt från ERUF
         'samhallsanalys@regiondalarna.se'
       )
     ),
-    julspecial(figur = 'gang_sack', ljus_farger = c('#ffd378', '#f3b94d', '#c8102e', '#ffd378', '#f3b94d'))
+    sasongspynt(app_namn = 'regionala_utvecklingsmedel')
   )
 )
 )
